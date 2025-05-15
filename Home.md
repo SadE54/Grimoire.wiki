@@ -1,1 +1,4 @@
-![screen_1](https://github.com/SadE54/Grimoire/blob/master/pictures/grimoire_screen_1.png)
+
+## Content 
+
+* [screenshots](https://github.com/SadE54/Grimoire/wiki/Screenshots)
